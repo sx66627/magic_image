@@ -9,6 +9,7 @@
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Wails](https://img.shields.io/badge/Wails-desktop-EA4C89?style=flat-square)
 ![Local](https://img.shields.io/badge/Генерация-локально-8B83D6?style=flat-square)
+![Nvidia](https://img.shields.io/badge/Nvidia-only-76B900?style=flat-square)
 
 [Возможности](#возможности) · [Первый запуск](#установка-и-первый-запуск) · [Модели](#где-скачать-модели) · [Подборка для 8 и 16 ГБ](#подборка-для-видеокарт-с-8-и-16-гб)
 
